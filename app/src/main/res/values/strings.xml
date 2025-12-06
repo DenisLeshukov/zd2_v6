@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">zd2_v6</string>
+    <string name="hint1">Логин</string>
+    <string name="hint2">Пароль</string>
+    <string name="btn_log">Войти</string>
+
+    <string name="doing">Что я сделал?</string>
+    <string name="relaxed">Как я расслабился?</string>
+
+    <string name="nastr">Мое настроение:</string>
+
+    <string name="save">Сохранить</string>
+
+    <string name="samo">Саморазвитие и релакс</string>
+
+
+    <string name="btn_spis">Список</string>
+    <string name="spis">Список</string>
+
+
+</resources>
