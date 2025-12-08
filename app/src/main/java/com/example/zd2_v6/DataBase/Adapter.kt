@@ -12,6 +12,8 @@ class Adapter : RecyclerView.Adapter<Adapter.PracticeViewHolder>() {
     class PracticeViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         val samo: TextView = itemView.findViewById(R.id.text_samo)
         val relax: TextView = itemView.findViewById(R.id.text_relax)
+        val category: TextView = itemView.findViewById(R.id.textCategory)
+        val mood: TextView = itemView.findViewById(R.id.textMood)
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): PracticeViewHolder {
@@ -24,6 +26,8 @@ class Adapter : RecyclerView.Adapter<Adapter.PracticeViewHolder>() {
         val current = practices[position]
         holder.samo.text = current.samo
         holder.relax.text = current.relax
+        holder.category.text = "Категория: ${current.category}"
+        holder.mood.text = "Оценка: ${current.mood}"
     }
 
     override fun getItemCount() = practices.size

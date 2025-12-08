@@ -24,7 +24,7 @@
         <activity
             android:name=".second_activity"
             android:exported="false"
-            android:theme="@style/Theme.AppCompat.NoActionBar" />
+            android:theme="@style/Theme.Material3.DayNight" />
         <activity
             android:name=".first_activity"
             android:exported="true"

@@ -7,5 +7,7 @@ import androidx.room.PrimaryKey
 data class Practice(
     @PrimaryKey(autoGenerate = true) val id: Int = 0,
     val samo: String,
-    val relax: String
+    val relax: String,
+    val category: String,
+    val mood: Int
 )
